@@ -1,0 +1,12 @@
+__pycache__/
+.git/
+.gradio/
+.idea/
+.ipynb_checkpoints/
+.vscode/
+Datasets/
+nava/
+*.jpg
+*.png
+*.jpeg
+*.JPG
